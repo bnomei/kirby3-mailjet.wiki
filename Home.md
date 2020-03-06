@@ -1,1 +1,3 @@
-Welcome to the kirby3-mailjet wiki!
+# Kirby 3 Mailjet
+
+Send transactional SMS, transactional E-Mail and Campaigns with Mailjet
