@@ -1,4 +1,5 @@
 **Sending a SMTP E-Mail with Authentification**
+
 Read more about [sending E-Mails with Kirby 3](https://getkirby.com/docs/guide/emails) in the docs. To send emails via SMTP you need to use [special transport options](https://github.com/bnomei/kirby3-mailjet/wiki/SMTP-Email:-Transport-Options).
 
 ```php
