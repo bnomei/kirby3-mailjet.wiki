@@ -1,0 +1,3 @@
+- unzip [master.zip](https://github.com/bnomei/kirby3-mailjet/archive/master.zip) as folder `site/plugins/kirby3-mailjet` or
+- `git submodule add https://github.com/bnomei/kirby3-mailjet.git site/plugins/kirby3-mailjet` or
+- `composer require bnomei/kirby3-mailjet`
