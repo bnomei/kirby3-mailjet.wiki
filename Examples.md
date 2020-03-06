@@ -1,0 +1,1 @@
+Check out the [examples to get started quickly](https://github.com/bnomei/kirby3-mailjet/tree/master/examples).
