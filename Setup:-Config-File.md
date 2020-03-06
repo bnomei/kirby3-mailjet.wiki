@@ -21,3 +21,11 @@ return [
     'bnomei.mailjet.smstoken' => function() { return env('MAILJET_SMSTOKEN'); },
 ];
 ```
+
+## Settings
+
+| bnomei.mailjet.              | Default        | Description               |            
+|---------------------------|----------------|---------------------------|
+| apikey | `null|callback` |  |
+| apisecret | `null|callback` |  |
+| smstoken | `null|callback` |  |
