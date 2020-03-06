@@ -9,7 +9,7 @@ $segmentID = mailjet()->segment('VIP'); // int
 This plugin provides two site methods `site()->mailjetContactslists()` and `site()->mailjetSegments()` which you can use in select fields to query the mailjet api.
 
 ```yaml
-mj_contactslists:
+mj_segments:
   label: Mailjet Segments
   type: select
   options: query
