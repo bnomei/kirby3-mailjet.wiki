@@ -6,7 +6,9 @@ $listID = mailjet()->contactslist('My Newsletter'); // int
 
 **Panel blueprints: select field**
 
-This plugin provides two site methods `site()->mailjetContactslists()` and `site()->mailjetSegments()` which you can use in select fields to query the mailjet api.
+This plugin provides two Site-Methods/Collections which you can use in select fields to query the mailjet api.
+- `site()->mailjetContactslists()` and `kirby()->collection('mailjetContactslists')`
+- `site()->mailjetSegments()` and `kirby()->collection('mailjetSegments')`
 
 ```yaml
 mj_contactslists:
@@ -14,7 +16,7 @@ mj_contactslists:
   type: select
   options: query
   query:
-    fetch: site.mailjetContactslists
+    fetch: kirby.collection('mailjetContactslists')
     text: "{{ arrayItem.text }}"
     value: "{{ arrayItem.value }}"
 ```
