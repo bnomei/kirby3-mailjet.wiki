@@ -4,7 +4,10 @@ Read more about [sending E-Mails with Kirby 3](https://getkirby.com/docs/guide/e
 
 ```php
 $success = kirby()->email([
-    'from' => 'mailjet@example.com', // you verified mailjet sender
+    'from' => new \Kirby\Cms\User([
+        'email' => 'mailjet@example.com', // your verified mailjet sender
+        'name' => 'Roger Rabbit', // your name
+    ]);
     'to' => 'roger@rabbit.us', // regular or Mailjets "magic" Contactlist-E-Mail
     'subject' => 'Subject Text',
     'body' => [
