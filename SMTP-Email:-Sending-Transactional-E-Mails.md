@@ -7,7 +7,7 @@ $success = kirby()->email([
     'from' => new \Kirby\Cms\User([
         'email' => 'mailjet@example.com', // your verified mailjet sender
         'name' => 'Roger Rabbit', // your name
-    ]);
+    ]),
     'to' => 'roger@rabbit.us', // regular or Mailjets "magic" Contactlist-E-Mail
     'subject' => 'Subject Text',
     'body' => [
