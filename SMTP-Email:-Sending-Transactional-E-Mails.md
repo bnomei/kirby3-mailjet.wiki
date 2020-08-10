@@ -17,3 +17,14 @@ $success = kirby()->email([
     'transport' => mailjet()->transport(), // <---- Mailjet SMTP Servers
 ])->isSent();
 ```
+
+**Sending E-Mails on development Servers**
+
+A common solution for catching all out going emails in development servers is setting the SMTP transport to a service like [Mailtrap](https://mailtrap.io). Alternatively you can use the `bnomei.mailjet.trap` option on you development server specific config file to set an email address and in code check for it's existence.
+
+```php
+$success = kirby()->email([
+    'from' => ...,
+    'to' => mailjet()->trap() ?? 'roger@rabbit.us',
+    ...
+```
