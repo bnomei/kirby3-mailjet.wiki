@@ -26,6 +26,6 @@ return [
 
 | bnomei.mailjet.              | Default        | Description               |            
 |---------------------------|----------------|---------------------------|
-| apikey | `null|callback` |  |
-| apisecret | `null|callback` |  |
-| smstoken | `null|callback` |  |
+| apikey | `null callback` |  |
+| apisecret | `null callback` |  |
+| smstoken | `null callback` |  |
