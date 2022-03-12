@@ -4,9 +4,9 @@ This plugin comes with [sensible defaults](https://github.com/bnomei/kirby3-mail
 $smtpTransportOptions = mailjet()->transport();
 ```
 
-## Sending Kirby Panel emails via Postmark
+## Sending Kirby Panel emails via Mailjet
 
-If you want to make Kirby use Postmark to send emails like the *password reset* from panel you have to set global `auth` and `email` config values. Thanks to @texnixe for your [support on this one](https://github.com/bnomei/kirby3-postmark/issues/2).
+If you want to make Kirby use Mailjet to send emails like the *password reset* from panel you have to set global `auth` and `email` config values. Thanks to @texnixe for your [support on this one](https://github.com/bnomei/kirby3-postmark/issues/2).
 
 **site/config/config.php**
 ```php
