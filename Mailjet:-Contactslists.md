@@ -16,7 +16,7 @@ mj_contactslists:
   type: select
   options: query
   query:
-    fetch: site.mailjetContactslists()
+    fetch: site.mailjetContactslists
     text: "{{ arrayItem.text }}"
     value: "{{ arrayItem.value }}"
 ```
